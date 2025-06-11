@@ -1,23 +1,32 @@
-## From `conduwuit`
+### Migrating to Tuwunel
 
-The migration between `conduwuit` latest version (v0.5.0) and `tuwunel` v1.0.0 is straightforward: the binary should be replaced and the new server started, the database format is the same.
+| Can I migrate from | |
+|-----------------|-----------|
+| conduwuit? | ✅ Yes. This will be supported at a minimum for one year, but likely indefinitely. |
+| Synapse? | ❌ Not yet, but this is planned and an important issue. Subscribe to [#2](https://github.com/matrix-construct/tuwunel/issues/2). |
+| Conduit? | ❌ Not right now, but this is planned for the near future. Subscribe to [#41](https://github.com/matrix-construct/tuwunel/issues/41). |
+| Any other fork of Conduit? | ❌ No. The migration must be explicitly listed in this table. |
+> [!CAUTION]
+> **Never switch between different forks of Conduit or you will corrupt your database.**
+> All derivatives of Conduit share the same linear database version without any awareness of other
+> forks. The database will permanently corrupt and we will not be able to help you.
 
-For now, only the binary is renamed from conduwuit to tuwunel on the main branch. The tags [0.5.0](https://github.com/matrix-construct/tuwunel/releases/tag/v0.5.0) and 0.4.7 are not renamed (still conduwuit) with no migration.
+#### Migrating from conduwuit
 
-The environment variables prefixed with `CONDUIT` and `CONDUWUIT` are still accepted in addition to the new `TUWUNEL` prefix.
+Migrating from conduwuit to Tuwunel _just works_. In technical parlance it is a "binary swap."
+All you have to do is update to the latest Tuwunel and change the path to the executable from
+`conduwuit` to `tuwunel`.
 
-## From `Conduit`
+Anything else named "conduwuit" is still recognized, this includes environment variables with prefixes
+such as `CONDUWUIT_`. In fact, `CONDUIT_` is still recognized for our legacy users. You may have
+noticed that various configs, yamls, services, users, and other items were renamed, but if you
+were a conduwuit user we recommend against changing anything at all. This will keep things simple.
+If you are not sure please ask. If you found out that something did in fact need to be changed
+please open an issue immediately.
 
-It is [planned](https://github.com/matrix-construct/tuwunel/issues/41) but won't work on the diverged Conduit database (v13+).
 
-## From `Synapse`
+### Upgrading & Downgrading Tuwunel
 
-Not at the moment (and possibly in the near future).
-
-## From `Dentdrite`
-
-No.
-
-## Downgrade
-
-Downgrading paths are _not_ supported, for example going from v0.5.0 (conduwuit) to v0.4.7.
+We strive to make moving between versions of Tuwunel safe and easy. Downgrading Tuwunel is always
+safe but often prevented by a guard. An error will indicate the downgrade is not possible and a
+newer version which does not error must be sought.
