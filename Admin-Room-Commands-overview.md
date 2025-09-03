@@ -146,3 +146,22 @@ pusher - pusher service
 short - short service
 raw - raw service
 ```
+
+---
+
+## Some (random) examples
+
+### Database compaction
+
+```
+!admin query raw compact 
+Options:
+-m, --map <MAP> 
+--start <START> 
+--stop <STOP> 
+--from <FROM> 
+--into <INTO> 
+--parallelism <PARALLELISM> There is one compaction job per column; then this controls how many columns are compacted in parallel. If zero, one compaction job is still run at a time here, but in exclusive-mode blocking any other automatic compaction jobs until complete
+--exhaustive 
+```
+`!admin query raw compact ...`
