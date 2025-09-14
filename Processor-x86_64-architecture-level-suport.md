@@ -14,6 +14,12 @@ When a new base instruction set came out, around 2008, it included SSE3, SSE4.1,
 
 (For the details see [Microarchitecture levels](https://en.wikipedia.org/wiki/X86-64#Microarchitecture_levels) in Wikipedia.)
 
+## Checking your CPU
+
+You may use `/lib64/ld-linux-x86-64.so.2 --help` command (since glibc v2.33) so print the levels supported by your system, at the end (after the title "Subdirectories of glibc-hwcaps directories, in priority order", witch "supported" tag.
+
+Otherwise you may need to check the feature *flags* supported in `/proc/cpuinfo`.
+
 ## Release matching
 
 Most of the recent consumer CPUs support x86-64-v3, which is generally a safe bet, but if you have an older processor or emulator, you may want to use v1 or v2 code.
