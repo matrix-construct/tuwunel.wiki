@@ -16,7 +16,7 @@ When a new base instruction set came out, around 2008, it included SSE3, SSE4.1,
 
 ## Checking your CPU
 
-You may use `/lib64/ld-linux-x86-64.so.2 --help` command (since glibc v2.33) so print the levels supported by your system, at the end (after the title "Subdirectories of glibc-hwcaps directories, in priority order", witch "supported" tag.
+You may use `/lib64/ld-linux-x86-64.so.2 --help` command (since glibc v2.33) to print the levels supported by your system, at the end (after the title "Subdirectories of glibc-hwcaps directories, in priority order", witch "supported" tag).
 
 Otherwise you may need to check the feature *flags* supported in `/proc/cpuinfo`.
 
