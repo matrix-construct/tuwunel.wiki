@@ -165,3 +165,6 @@ Options:
 --exhaustive 
 ```
 `!admin query raw compact ...`
+
+### Various tricky command examples
+- `!admin query room-timeline pdus --limit 1 #tuwunel:grin.hu 0` - where 0 is the sequence number of the event, and for backfilled events it's negative
