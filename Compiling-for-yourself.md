@@ -7,6 +7,7 @@ However if you choose to follow the **dev** branch (which is generally safe for 
 - Set up usual rust environment ([installing Rust](https://rust-lang.org/tools/install/) aka `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`)
 - Get source, enter source dir
 - `cargo build --release`
+- the result is in `./targets/release/tuwunel`
 
 That's it.
 
