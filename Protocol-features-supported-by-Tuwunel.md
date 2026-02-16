@@ -22,7 +22,7 @@ This page tries to collect which [Matrix Specification Proposals](https://spec.m
 
 - MSC3266 - Room Summary API: In Standalone mode Element Call is able to join rooms over federation using knocking.
 - MSC3401 - Native Group VoIP Signalling
-- MSC3898 - Native Matrix VoIP signalling for cascaded WebStream SFUs [selective forwarding unit]
+- MSC3898 - Native Matrix VoIP signalling for cascaded WebStream SFUs [selective forwarding unit] [#307](https://github.com/matrix-construct/tuwunel/issues/307)
 - MSC4140 - Delayed Events: Delayed events are required for proper call participation signalling.
 - MSC4142 - MatrixRtc
 - MSC4222 - Adding state_after to sync v2: Allow clients to opt-in to a change of the sync v2 API that allows them to correctly track the state of the room.
