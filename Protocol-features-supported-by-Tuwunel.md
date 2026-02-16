@@ -11,14 +11,14 @@ This page tries to collect which [Matrix Specification Proposals](https://spec.m
 - MSC4254 - Usage of RFC7009 Token Revocation for Matrix client logout [#17](https://github.com/matrix-construct/tuwunel/issues/17)
 
 ### Generic
-- MSC2246 - Asynchronous media uploads
-- MSC2966 - Usage of OAuth 2.0 Dynamic Client Registration in Matrix
-- MSC4147 - Web push (e2ee)
+- MSC2246 - Asynchronous media uploads [#263](https://github.com/matrix-construct/tuwunel/issues/263)
+- MSC2966 - Usage of OAuth 2.0 Dynamic Client Registration in Matrix [#15](https://github.com/matrix-construct/tuwunel/issues/15)
+- MSC4147 - Web push (e2ee) [#223](https://github.com/matrix-construct/tuwunel/issues/223)
 - …
 
 ### Element call
-- MSC4143 - (v1.4.6?)
-- MSC4195 - (v1.4.6?)
+- MSC4143 - (v1.4.6?) [#42](https://github.com/matrix-construct/tuwunel/issues/42)
+- MSC4195 - (v1.4.6?) [#42](https://github.com/matrix-construct/tuwunel/issues/42)
 
 - MSC3266 - Room Summary API: In Standalone mode Element Call is able to join rooms over federation using knocking.
 - MSC3401 - Native Group VoIP Signalling
